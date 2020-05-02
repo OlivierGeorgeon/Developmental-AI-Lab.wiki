@@ -68,6 +68,12 @@ Dans un nouveau terminal, faire :
 
 `cd ~/catkin_ws/src/TestROS`
 
+Si vous utilisez votre propre fichier world.py, vous devrez peut être lui attribuer les droits d'exécution: 
+
+`chmod +x world.py`
+
+Executer world.py: 
+
 `./world.py`
 
 ![Figure2_4](https://user-images.githubusercontent.com/11695651/80861318-39aaaf80-8c6e-11ea-8086-c529eff70051.PNG)
