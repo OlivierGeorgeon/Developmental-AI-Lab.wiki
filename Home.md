@@ -1,6 +1,8 @@
 # world.py
 
-Lancer [world.py](https://github.com/OlivierGeorgeon/TestROS/blob/master/world.py) dans votre environnement de développement python favori, par exemple [pycharm](https://www.jetbrains.com/pycharm/). Vous obtenez la trace d'interaction de l'agent avec son environnement pendant 10 cycles d'interaction.
+Le fichier [world.py](https://github.com/OlivierGeorgeon/TestROS/blob/master/world.py) contient le cadre général pour implémenter un agent interagissant avec un environnement.
+
+Lancer [world.py](https://github.com/OlivierGeorgeon/TestROS/blob/master/world.py)  dans votre environnement de développement python favori, par exemple [pycharm](https://www.jetbrains.com/pycharm/). Vous obtenez la trace d'interaction de l'agent avec son environnement pendant 10 cycles d'interaction (Figure 1).
 
 ![Figure1_1](https://user-images.githubusercontent.com/11695651/80859815-d7e54800-8c63-11ea-8897-444e2a8f7604.PNG)
 
@@ -11,6 +13,8 @@ Compléter les TODOs:
 1. Implémenter le mécanisme de décision de l'agent.
 1. Implémenter le mécanisme d'anticipation de l'agent.
 1. Définir les valeurs des interactions
-1. choisir l'environnement
+1. Choisir l'environnement
+
+Lancer world.py pour voir la trace d'interaction de votre agent avec l'environnement que vous avez choisi.
 
 # turtlesim_enacter.py
