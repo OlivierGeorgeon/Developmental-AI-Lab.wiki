@@ -23,7 +23,9 @@ Au début du fichier world.py, décommenter cette ligne pour importer le program
 A la fin du fichier world.py, sélectioner l'environnement TurtleSimEnacter() : 
 
 `# e = Environment1()`
+
 `# e = Environment2()`
+
 `e = TurtleSimEnacter()`
 
 # EXECUTER 
