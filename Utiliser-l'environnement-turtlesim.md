@@ -35,3 +35,5 @@ A la fin du fichier world.py, sélectionner l'environnement TurtleSimEnacter() e
 # EXECUTER 
 
 `cd ~/catkin/src/TestROS`
+
+`./world.py`
