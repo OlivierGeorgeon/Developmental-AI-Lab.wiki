@@ -24,7 +24,7 @@ Au début du fichier world.py, décommenter la ligne suivante pour importer le p
 
 `from turtlesim_enacter import TurtleSimEnacter`
 
-A la fin du fichier world.py, sélectionner l'environnement TurtleSimEnacter() : 
+A la fin du fichier world.py, sélectionner l'environnement TurtleSimEnacter() en commentant et décommentant les lignes suivantes : 
 
 `# e = Environment1()`
 
