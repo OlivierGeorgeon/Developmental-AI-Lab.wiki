@@ -46,6 +46,7 @@ Pour lancer le simulateur turtlesim, ouvrir un nouveau terminal et faire :
 
 `rosrun turtlesim turtlesim_node`
 
+Le simulateur turtlesim se lance (Figure 1).
 
 ![Figure2_1a](https://user-images.githubusercontent.com/11695651/80861149-ed12a480-8c6c-11ea-9485-a5b6eb1924b1.PNG)
 
@@ -61,11 +62,11 @@ Executer turtlesim_enacter.py
 
 `./turtlesim_enacter.py`
 
-
+Suivez les instructions pour contrôler le mouvement de la tortue (Figure 2).
 
 ![Figure2_3](https://user-images.githubusercontent.com/11695651/80861255-a1acc600-8c6d-11ea-98a3-4f93d8131466.PNG)
 
-_Figure 1: turtlesim_
+_Figure 1: controler la tortue_
 
 ## Lancer l'agent
 
@@ -81,4 +82,8 @@ Executer world.py:
 
 `./world.py`
 
+Le terminal affiche la trace d'interaction, et le simulateur exécute les interactions commandées par l'agent (Figure 3).
+
 ![Figure2_4](https://user-images.githubusercontent.com/11695651/80861318-39aaaf80-8c6e-11ea-8086-c529eff70051.PNG)
+
+_Figure 3: L'agent interagit avec l'environnement dans le simulateur_
