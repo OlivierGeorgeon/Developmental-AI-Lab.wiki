@@ -52,7 +52,7 @@ _Figure 1: Turtlesim_
 
 ## Tester turtlesim_enacter.py
 
-Dans le terminal, entrer :
+Dans un nouveau terminal, entrer :
 
 `cd ~/catkin_ws/src/TestROS`
 
