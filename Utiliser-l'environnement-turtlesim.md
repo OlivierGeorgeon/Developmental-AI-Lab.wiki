@@ -46,6 +46,10 @@ Pour lancer le simulateur turtlesim, ouvrir un nouveau terminal et faire :
 
 `rosrun turtlesim turtlesim_node`
 
+![Figure2_1a](https://user-images.githubusercontent.com/11695651/80861149-ed12a480-8c6c-11ea-9485-a5b6eb1924b1.PNG)
+
+_Figure 1: Turtlesim_
+
 ## Tester turtlesim_enacter.py
 
 Dans le terminal, entrer :
