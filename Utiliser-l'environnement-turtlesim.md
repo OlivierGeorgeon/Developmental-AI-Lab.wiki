@@ -66,7 +66,7 @@ Suivez les instructions pour contrôler le mouvement de la tortue (Figure 2).
 
 ![Figure2_3](https://user-images.githubusercontent.com/11695651/80861255-a1acc600-8c6d-11ea-98a3-4f93d8131466.PNG)
 
-_Figure 1: controler la tortue_
+_Figure 2: controler la tortue_
 
 ## Lancer l'agent
 
