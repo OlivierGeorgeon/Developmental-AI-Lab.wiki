@@ -60,6 +60,7 @@ Executer turtlesim_enacter.py
 
 `./turtlesim_enacter.py`
 
+![Figure2_3](https://user-images.githubusercontent.com/11695651/80861255-a1acc600-8c6d-11ea-98a3-4f93d8131466.PNG)
 
 # Lancer l'agent
 
