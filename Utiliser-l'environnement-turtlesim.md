@@ -36,7 +36,7 @@ A la fin du fichier world.py, sélectionner l'environnement TurtleSimEnacter() e
 
 # EXECUTER 
 
-# Lancer le simulateur turtlesim
+## Lancer le simulateur turtlesim
 
 Pour lancer ROS, dans un terminal, faire :
 
@@ -62,7 +62,7 @@ Executer turtlesim_enacter.py
 
 ![Figure2_3](https://user-images.githubusercontent.com/11695651/80861255-a1acc600-8c6d-11ea-98a3-4f93d8131466.PNG)
 
-# Lancer l'agent
+## Lancer l'agent
 
 Dans un nouveau terminal, faire :
 
