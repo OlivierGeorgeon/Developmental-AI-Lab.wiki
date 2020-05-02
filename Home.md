@@ -1,10 +1,10 @@
 # world.py
 
-Lancer [world.py](https://github.com/OlivierGeorgeon/TestROS/blob/master/world.py) dans votre environnement de développement python favori, par exemple [pycharm](https://www.jetbrains.com/pycharm/).
+Lancer [world.py](https://github.com/OlivierGeorgeon/TestROS/blob/master/world.py) dans votre environnement de développement python favori, par exemple [pycharm](https://www.jetbrains.com/pycharm/). Vous obtenez la trace d'interaction de l'agent avec son environnement pendant 10 cycles d'interaction.
 
 ![Figure1_1](https://user-images.githubusercontent.com/11695651/80859815-d7e54800-8c63-11ea-8897-444e2a8f7604.PNG)
 
-_Figure 1: Trace de l'agent interagissant avec son environnement_
+_Figure 1: Trace d'interaction_
 
 Compléter les TODOs: 
 
