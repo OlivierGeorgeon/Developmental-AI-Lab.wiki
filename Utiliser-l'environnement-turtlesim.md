@@ -8,7 +8,7 @@ Pour installer l'environnement ROS dans une machine virtuelle VirtualBox, suivez
 
 Dans le terminal, entrer :
 
-`cd ~/catkin/src/`
+`cd ~/catkin_ws/src/`
 
 `git clone https://github.com/OlivierGeorgeon/TestROS.git`
 
@@ -16,15 +16,15 @@ Dans le terminal, entrer :
 
 Dans le terminal, entrer :
 
-`cd ~/catkin/src/TestROS`
+`cd ~/catkin_ws/src/TestROS`
 
 `gedit world.py`
 
-Au début du fichier world.py, décommenter cette ligne pour importer le programme turtlesim_enacter : 
+Au début du fichier world.py, décommenter la ligne suivante pour importer le programme turtlesim_enacter : 
 
 `from turtlesim_enacter import TurtleSimEnacter`
 
-A la fin du fichier world.py, sélectioner l'environnement TurtleSimEnacter() : 
+A la fin du fichier world.py, sélectionner l'environnement TurtleSimEnacter() : 
 
 `# e = Environment1()`
 
