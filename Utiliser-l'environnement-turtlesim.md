@@ -12,7 +12,7 @@ Dans le terminal, entrer :
 
 `git clone https://github.com/OlivierGeorgeon/TestROS.git`
 
-## Configurer
+## Configurer world.py
 
 Dans le terminal, entrer :
 
