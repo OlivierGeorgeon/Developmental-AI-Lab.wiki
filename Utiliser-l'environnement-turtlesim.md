@@ -38,9 +38,24 @@ A la fin du fichier world.py, sélectionner l'environnement TurtleSimEnacter() e
 
 # Lancer le simulateur turtlesim
 
-Dans un terminal, faire :
+Pour lancer ROS, dans un terminal, faire :
+
+`roscore`
+
+Pour lancer le simulateur turtlesim, ouvrir un nouveau terminal et faire :
 
 `rosrun turtlesim turtlesim_node`
+
+## Tester turtlesim_enacter.py
+
+Dans le terminal, entrer :
+
+`cd ~/catkin_ws/src/TestROS`
+
+Executer turtlesim_enacter.py
+
+`./turtlesim_enacter.py`
+
 
 # Lancer l'agent
 
