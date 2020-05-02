@@ -82,7 +82,7 @@ Executer world.py:
 
 `./world.py`
 
-Le terminal affiche la trace d'interaction, et le simulateur exécute les interactions commandées par l'agent (Figure 3).
+Le simulateur exécute les interactions commandées par l'agent, et le terminal affiche la trace d'interaction au fur et à mesure (Figure 3).
 
 ![Figure2_4](https://user-images.githubusercontent.com/11695651/80861318-39aaaf80-8c6e-11ea-8086-c529eff70051.PNG)
 
