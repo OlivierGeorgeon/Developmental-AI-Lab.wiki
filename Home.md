@@ -15,6 +15,6 @@ Compléter les TODOs:
 1. Définir les valeurs des interactions
 1. Choisir l'environnement
 
-Lancer world.py pour voir la trace d'interaction de votre agent avec l'environnement que vous avez choisi.
+Lancer votre version de world.py pour voir la trace d'interaction de l'agent que vous avez implémenté avec l'environnement que vous avez choisi.
 
 # turtlesim_enacter.py
