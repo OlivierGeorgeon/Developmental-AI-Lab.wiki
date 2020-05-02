@@ -1,5 +1,31 @@
-# INSTALLER L'ENVIRONNEMENT ROS
+# INSTALLER L'ENVIRONNEMENT
+
+## Installer ROS dans une machine virtuelle 
 
 Pour installer l'environnement ROS dans une machine virtuelle VirtualBox, suivez les étapes 1 et 2 de la procédure [Configuration de l'environnement de travail](https://github.com/UCLy/INIT/wiki/Configuration-de-l'environnement-de-travail).
 
+## Télécharger les fichiers TestROS
+
+`cd ~/catkin/src/`
+
+`git clone https://github.com/OlivierGeorgeon/TestROS.git`
+
+## Editer turtlesim_enacter.py
+
+`cd ~/catkin/src/TestROS`
+
+`gedit world.py`
+
+Au début du fichier world.py, décommenter cette ligne pour importer le programme turtlesim_enacter : 
+
+`from turtlesim_enacter import TurtleSimEnacter`
+
+A la fin du fichier world.py, sélectioner l'environnement TurtleSimEnacter() : 
+
+`# e = Environment1()`
+`# e = Environment2()`
+`e = TurtleSimEnacter()`
+
 # EXECUTER 
+
+`cd ~/catkin/src/TestROS`
