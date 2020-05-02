@@ -12,8 +12,8 @@ _Figure 1: Trace d'interaction_
 
 Compléter les TODOs: 
 
-1. Implémenter le mécanisme de décision de l'agent.
-1. Implémenter le mécanisme d'anticipation de l'agent.
+1. Implémenter le mécanisme de décision de votre agent.
+1. Implémenter le mécanisme d'anticipation de votre agent.
 1. Définir les valeurs des interactions
 1. Choisir l'environnement
 
