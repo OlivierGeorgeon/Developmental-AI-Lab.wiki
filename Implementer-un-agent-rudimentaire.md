@@ -19,5 +19,5 @@ Compléter les TODOs:
 
 Executer votre version de world.py pour voir la trace d'interaction de l'agent que vous avez implémenté avec l'environnement que vous avez choisi.
 
-Si vous n'avez pas installé ROS, vous ne pouvez pas utiliser l'environnement Turtlesim.
+Pour tester votre agent dan l'environnement Turtlesim, suivez cette procédure.
 
