@@ -1,6 +1,6 @@
 # TESTER world.py
 
-Le fichier [world.py](https://github.com/OlivierGeorgeon/TestROS/blob/master/world.py) contient le cadre général pour implémenter un agent interagissant avec un environnement.
+Le fichier [world.py](https://github.com/OlivierGeorgeon/TestROS/blob/master/world.py) contient le cadre général pour implémenter un agent interagissant avec un environnement. Le nom "world" vient du fait qu'il contient à la fois l'agent et son environnement.
 
 Executer [world.py](https://github.com/OlivierGeorgeon/TestROS/blob/master/world.py)  dans votre environnement de développement python favori, par exemple [pycharm](https://www.jetbrains.com/pycharm/). Vous obtenez la trace d'interaction de l'agent avec son environnement pendant 10 cycles d'interaction (Figure 1).
 
