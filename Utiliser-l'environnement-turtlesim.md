@@ -18,6 +18,8 @@ Dans le terminal, entrer :
 
 `cd ~/catkin_ws/src/TestROS`
 
+Ouvrir world.py
+
 `gedit world.py`
 
 Au début du fichier world.py, décommenter la ligne suivante pour importer le programme turtlesim_enacter : 
