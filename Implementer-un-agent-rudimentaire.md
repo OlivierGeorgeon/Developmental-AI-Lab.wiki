@@ -8,6 +8,8 @@ Executer [world.py](https://github.com/OlivierGeorgeon/TestROS/blob/master/world
 
 _Figure 1: Trace d'interaction_
 
+Cet agent choisit toujours l'action 0 et anticipe toujours le résultat 0. Il est donc toujours satisfait de son anticipation mais "malheureux" car cette interaction a pour valeur -1.
+
 # MODIFIER world.py
 
 Compléter les TODOs: 
