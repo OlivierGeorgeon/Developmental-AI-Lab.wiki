@@ -69,15 +69,10 @@ _Figure 1: Turtlesim_
 
 ## Tester turtlesim_enacter.py
 
-Dans un nouveau terminal, entrer :
+Dans un nouveau terminal, executer turtlesim_enacter.py:
 
 ```
 cd ~/catkin_ws/src/TestROS
-```
-
-Executer turtlesim_enacter.py
-
-```
 ./turtlesim_enacter.py
 ```
 
