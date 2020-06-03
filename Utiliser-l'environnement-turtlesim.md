@@ -42,6 +42,10 @@ Pour lancer ROS, dans un terminal, faire :
 
 `roscore`
 
+![Figure_lancer_roscore](https://user-images.githubusercontent.com/11695651/83604210-18432900-a576-11ea-9980-9165268d2eae.PNG)
+
+Laisser ce terminal ouvert.
+
 Pour lancer le simulateur turtlesim, ouvrir un nouveau terminal et faire :
 
 `rosrun turtlesim turtlesim_node`
