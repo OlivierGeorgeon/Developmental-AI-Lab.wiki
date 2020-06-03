@@ -8,31 +8,38 @@ Pour installer l'environnement ROS dans une machine virtuelle VirtualBox, suivez
 
 Dans le terminal, entrer :
 
-`cd ~/catkin_ws/src/`
-
-`git clone https://github.com/OlivierGeorgeon/TestROS.git`
+```
+cd ~/catkin_ws/src/
+git clone https://github.com/OlivierGeorgeon/TestROS.git
+```
 
 ## Configurer world.py
 
 Dans le terminal, entrer :
 
-`cd ~/catkin_ws/src/TestROS`
+```
+cd ~/catkin_ws/src/TestROS
+```
 
 Ouvrir world.py
 
-`gedit world.py`
+```
+gedit world.py
+```
 
 Au début du fichier world.py, décommenter la ligne suivante pour importer le programme turtlesim_enacter : 
 
-`from turtlesim_enacter import TurtleSimEnacter`
+```
+from turtlesim_enacter import TurtleSimEnacter
+```
 
 A la fin du fichier world.py, sélectionner l'environnement TurtleSimEnacter() en commentant et décommentant les lignes suivantes : 
 
-`# e = Environment1()`
-
-`# e = Environment2()`
-
-`e = TurtleSimEnacter()`
+```
+# e = Environment1()
+# e = Environment2()
+e = TurtleSimEnacter()
+```
 
 # EXECUTER 
 
@@ -40,7 +47,9 @@ A la fin du fichier world.py, sélectionner l'environnement TurtleSimEnacter() e
 
 Pour lancer ROS, dans un terminal, faire :
 
-`roscore`
+```
+roscore
+```
 
 ![Figure_lancer_roscore](https://user-images.githubusercontent.com/11695651/83604210-18432900-a576-11ea-9980-9165268d2eae.PNG)
 
@@ -48,7 +57,9 @@ Laisser ce terminal ouvert.
 
 Pour lancer le simulateur turtlesim, ouvrir un nouveau terminal et faire :
 
-`rosrun turtlesim turtlesim_node`
+```
+rosrun turtlesim turtlesim_node
+```
 
 Le simulateur turtlesim se lance (Figure 1).
 
@@ -60,11 +71,15 @@ _Figure 1: Turtlesim_
 
 Dans un nouveau terminal, entrer :
 
-`cd ~/catkin_ws/src/TestROS`
+```
+cd ~/catkin_ws/src/TestROS
+```
 
 Executer turtlesim_enacter.py
 
-`./turtlesim_enacter.py`
+```
+./turtlesim_enacter.py
+```
 
 Suivez les instructions pour contrôler le mouvement de la tortue (Figure 2).
 
@@ -76,15 +91,21 @@ _Figure 2: controler la tortue_
 
 Dans un nouveau terminal, faire :
 
-`cd ~/catkin_ws/src/TestROS`
+```
+cd ~/catkin_ws/src/TestROS
+```
 
 Si vous utilisez votre propre fichier world.py, vous devrez peut être lui attribuer les droits d'exécution : 
 
-`chmod +x world.py`
+```
+chmod +x world.py
+```
 
 Executer world.py : 
 
-`./world.py`
+```
+./world.py
+```
 
 Le simulateur exécute les interactions commandées par l'agent, et le terminal affiche la trace d'interaction au fur et à mesure (Figure 3).
 
