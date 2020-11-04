@@ -1,11 +1,13 @@
 # L'agent qui n'aimait pas s'ennuyer
 
 Implémenter un agent qui : 
-1. apprend à prédire le résultat (outcome) de ses action à partir de ses expériences d'interaction avec son environnement
+1. apprend à prédire le résultat (outcome) de ses action. 
 1. choisit une action différente quand ses prédictions sont correctes depuis trop longtemps
 
 L'agent peut choisir entre deux actions possibles : "0" ou "1".
 Il peut recevoir deux outcome possibles : "0" ou "1".
+
+Tester l'agent dans l'environnement 1 et dans l'environnement 2
 
 La Figure 1 montre un exemple de trace obtenue dans l'environnement 1 (selon les particularités de votre implémentation, vous pouvez obtenir une trace un peu différente)
 
