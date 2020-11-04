@@ -2,7 +2,7 @@
 
 Implémenter un agent qui : 
 1. apprend à prédire le résultat (outcome) de ses action en fonction de son environnement. 
-1. choisit une action différente quand ses prédictions sont correctes depuis trop longtemps (fixer un temps arbitraire, par exemple 4 pas).
+1. choisit une action différente quand ses prédictions sont correctes depuis trop longtemps (fixer un temps arbitraire, par exemple 4 cycles d'interaction).
 
 L'agent peut choisir entre deux actions possibles : "0" ou "1".
 Il peut recevoir deux outcome possibles : "0" ou "1".
