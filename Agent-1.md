@@ -5,7 +5,9 @@ Implémenter un agent qui :
 1. choisit une action différente quand ses prédictions sont correctes depuis trop longtemps
 
 L'agent peut choisir entre deux actions possibles : "0" ou "1".
-L'agent peut recevoir deux outcome possibles : "0" ou "1".
+Il peut recevoir deux outcome possibles : "0" ou "1".
+
+La Figure 1 montre un exemple de trace obtenue dans l'environnement 1 (selon les particularités de votre implémentation, vous pouvez obtenir une trace un peu différente)
 
 ![Trace_anticipation_ennui_hedoniste](https://user-images.githubusercontent.com/11695651/98084964-e7488680-1e7c-11eb-901a-5f3b6003c432.PNG)
-_Figure 1_
+_Figure 1. La Satisfaction est un triplet (anticipation correcte, valeur de l'interaction, ennui). Pendant les 4 premiers pas, l'agent anticipe correctement l'outcome. Au quatrième pas, il s'ennuie alors il choisit une action différente au 5eme pas. Au 6ème pas, il anticipe correctement l'outcome_
