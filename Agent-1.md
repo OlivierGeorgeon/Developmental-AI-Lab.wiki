@@ -1,2 +1,11 @@
 # L'agent qui n'aimait pas s'ennuyer
 
+Implémenter un agent qui : 
+1. apprend à prédire le résultat (outcome) de ses action à partir de ses expériences d'interaction avec son environnement
+1. choisit une action différente quand ses prédictions sont correctes depuis trop longtemps
+
+L'agent peut choisir entre deux actions possibles : "0" ou "1".
+L'agent peut recevoir deux outcome possibles : "0" ou "1".
+
+![Trace_anticipation_ennui_hedoniste](https://user-images.githubusercontent.com/11695651/98084964-e7488680-1e7c-11eb-901a-5f3b6003c432.PNG)
+_Figure 1_
