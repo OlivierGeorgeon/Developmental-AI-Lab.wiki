@@ -1,7 +1,7 @@
 # L'agent qui n'aimait pas s'ennuyer
 
 Implémenter un agent qui : 
-1. apprend à prédire le résultat (outcome) de ses action. 
+1. apprend à prédire le résultat (outcome) de ses action en fonction de son environnement. 
 1. choisit une action différente quand ses prédictions sont correctes depuis trop longtemps
 
 L'agent peut choisir entre deux actions possibles : "0" ou "1".
