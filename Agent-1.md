@@ -7,7 +7,7 @@ Implémenter un agent qui :
 L'agent peut choisir entre deux actions possibles : "0" ou "1".
 Il peut recevoir deux outcome possibles : "0" ou "1".
 
-Tester l'agent dans l'environnement 1 et dans l'environnement 2
+Tester l'agent dans l'environnement 1 et dans l'environnement 2.
 
 La Figure 1 montre un exemple de trace obtenue dans l'environnement 1. Selon les particularités de votre implémentation, vous pouvez obtenir une trace un peu différente.
 
