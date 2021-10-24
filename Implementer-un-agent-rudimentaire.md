@@ -12,7 +12,12 @@ Cet agent choisit toujours l'action 0 et anticipe toujours le résultat 0. Il es
 
 # MODIFIER world.py
 
-Compléter les TODOs: 
+Faite 
+
+* [Agent 1](Agent-1)
+* [Agent 2](Agent-2)
+
+A chaque fois, compléter les TODOs: 
 
 1. Implémenter le mécanisme d'anticipation de votre agent.
 1. Implémenter le mécanisme de décision de votre agent.
@@ -21,8 +26,5 @@ Compléter les TODOs:
 
 Executer votre version de world.py pour voir la trace d'interaction de l'agent que vous avez implémenté avec l'environnement que vous avez choisi.
 
-Faite 
 
-* [Agent 1](Agent-1)
-* [Agent 2](Agent-2)
 
