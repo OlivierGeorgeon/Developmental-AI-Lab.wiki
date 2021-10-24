@@ -21,5 +21,8 @@ Compléter les TODOs:
 
 Executer votre version de world.py pour voir la trace d'interaction de l'agent que vous avez implémenté avec l'environnement que vous avez choisi.
 
-Pour tester votre agent dans l'environnement Turtlesim, suivre la procédure [Utiliser l'environnement turtlesim](Utiliser-l'environnement-turtlesim).
+Faite 
+
+* [Agent 1](Agent-1)
+* [Agent 2](Agent-2)
 
