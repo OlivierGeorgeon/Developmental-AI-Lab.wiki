@@ -14,8 +14,8 @@ Cet agent choisit toujours l'action 0 et anticipe toujours le résultat 0. Il es
 
 Compléter les TODOs: 
 
-1. Implémenter le mécanisme de décision de votre agent.
 1. Implémenter le mécanisme d'anticipation de votre agent.
+1. Implémenter le mécanisme de décision de votre agent.
 1. Définir les valeurs des interactions dans la table `hedonist_table`
 1. Choisir l'environnement
 
