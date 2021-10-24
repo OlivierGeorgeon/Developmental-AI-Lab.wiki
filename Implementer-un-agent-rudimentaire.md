@@ -4,7 +4,7 @@ Le fichier [world.py](https://github.com/OlivierGeorgeon/TestROS/blob/master/wor
 
 Executer [world.py](https://github.com/OlivierGeorgeon/TestROS/blob/master/world.py)  dans votre IDE python favori, par exemple [pycharm](https://www.jetbrains.com/pycharm/). Vous obtenez la trace d'interaction de l'agent pendant 10 cycles d'interaction (Figure 1).
 
-![Figure1_1](https://user-images.githubusercontent.com/11695651/81179974-b5786500-8faa-11ea-8684-8416718dd189.PNG)
+![Trace_agent_0](https://user-images.githubusercontent.com/11695651/138603283-edd42015-57cf-4834-881e-d61682069398.PNG)
 
 _Figure 1: Trace d'interaction_
 
