@@ -4,6 +4,7 @@ Excuter [l'Agent2 que vous avez fait précédemment](Agent-2) dans l'environneme
 Pour cela, utiliser le programme [Turtlepy_enacter.py](https://github.com/OlivierGeorgeon/TestROS/blob/master/turtlepy_enacter.py).
 
 ![TurtlePy](https://user-images.githubusercontent.com/11695651/140096204-1518e200-fc1f-4f5c-9615-39a058fa4368.PNG)
+
 _Figure 1: Environnement TurtlePy enacter_
 
 Créer un Agent3 en modificiant votre Agent2 pour qu'il puisse choisir parmi 3 actions: 0, 1 ou 2. 
