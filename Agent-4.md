@@ -1,0 +1,12 @@
+# L'agent qui anticipait un peu mieux
+
+Créer l’Agent4 qui apprend à anticiper les résultats de ses actions dans n’importe lequel des trois environnements 1 2, ou 3 et choisit les actions
+qui produisent des interactions positives.
+
+L’agent 4 va donc devoir choisir sa prochaine action en fonction du contexte dans lequel il se situe.
+
+Nous allons caractériser le contexte par l’interaction (couple [action, outcome]) qui a été effectuée au cycle d’avant. Il nous faut un tableau qui mémorise des couples [interaction(t-1), interaction(t)]. A la fin de chaque cycle on rajoute une ligne dans ce tableau si elle n’existe pas déjà.
+
+Le mécanisme prédictif de l’agent va se baser sur ce tableau pour anticiper l’interaction qu’il pourra faire au temps t+1 connaissant l’interaction qu’il a faite au temps t.
+
+Tester l'Agent4 ans l'environnement TurtlePy. Il ne peut pas toujours anticiper qu'il va se cogner, mais quand il se cogne, il doit pouvoir anticiper que s'il essaie d'avancer encore il se cognera à nouveau. 
