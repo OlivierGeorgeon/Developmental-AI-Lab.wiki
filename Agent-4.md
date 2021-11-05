@@ -9,4 +9,4 @@ Nous allons caractériser le contexte par l’interaction (couple [action, outco
 
 Le mécanisme prédictif de l’agent va se baser sur ce tableau pour anticiper l’interaction qu’il pourra faire au temps t+1 connaissant l’interaction qu’il a faite au temps t.
 
-Tester l'Agent4 ans l'environnement TurtlePy. Il ne peut pas toujours anticiper qu'il va se cogner, mais quand il se cogne, il doit pouvoir anticiper que s'il essaie d'avancer encore il se cognera à nouveau. 
+Tester l'Agent4 ans l'environnement TurtlePy utilisé [précédemment](Agent-3). Il ne peut pas toujours anticiper qu'il va se cogner, mais quand il se cogne, il pourra anticiper que s'il essaie d'avancer encore il se cognera à nouveau. 
