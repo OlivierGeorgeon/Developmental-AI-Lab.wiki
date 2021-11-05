@@ -3,6 +3,8 @@
 Excuter [l'Agent2 que vous avez fait précédemment](Agent-2) dans l'environnement TurtlePy. 
 Pour cela, utiliser le programme [Turtlepy_enacter.py](https://github.com/OlivierGeorgeon/TestROS/blob/master/turtlepy_enacter.py).
 
+Noter que cet environnement renvoie outcome 0 quand la tortue avance sans se cogner, et outcome 1 quand elle se cogne sur le bord de la fenêtre. Il peut être nécessaire d'agrandir la fenêtre avec votre souris pour voir le bord. 
+
 ![TurtlePy](https://user-images.githubusercontent.com/11695651/140096204-1518e200-fc1f-4f5c-9615-39a058fa4368.PNG)
 
 _Figure 1: Les actions générées par TurtlePy-enacter dans l'environnement TurtlePy_
