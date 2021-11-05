@@ -1,7 +1,6 @@
 # L'agent qui anticipait un peu mieux
 
-Créer l’Agent4 qui apprend à anticiper les résultats de ses actions dans n’importe lequel des trois environnements 1 2, ou 3 et choisit les actions
-qui produisent des interactions positives.
+Créer l’Agent4 qui apprend à anticiper les résultats de ses actions dans n’importe lequel des trois environnements 1 2, ou 3. En se basant sur ses anticipations, il choisit les actions qui produisent des interactions positives.
 
 L’agent 4 va donc devoir choisir sa prochaine action en fonction du contexte dans lequel il se situe.
 
