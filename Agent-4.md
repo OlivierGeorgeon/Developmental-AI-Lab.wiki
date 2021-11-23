@@ -5,8 +5,9 @@ Créer l’Agent4 qui apprend à anticiper les résultats de ses actions dans n�
 L’agent 4 va donc devoir choisir sa prochaine action en fonction du contexte dans lequel il se situe.
 
 Nous allons caractériser le contexte par l’interaction (couple [action, outcome]) qui a été effectuée au cycle d’avant. 
-Utiliser la class `Interaction` disponible dans [resources.py](https://github.com/OlivierGeorgeon/TestROS/blob/master/resources.py).
 A chaque fin de cycle _t_, l'agent doit mémoriser la séquence [interaction(_t-1_), interaction(_t_)] qui a été effectuée.
+
+Pour faciliter l'implémentation, utiliser la class `Interaction` disponible dans [resources.py](https://github.com/OlivierGeorgeon/TestROS/blob/master/resources.py).
 
 Le mécanisme prédictif de l’agent va se baser sur cette mémoire des séquences pour anticiper l’interaction qu’il pourra faire au temps _t+1_ connaissant l’interaction qu’il a faite au temps _t_.
 
