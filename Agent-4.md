@@ -8,4 +8,8 @@ Nous allons caractériser le contexte par l’interaction (couple [action, outco
 
 Le mécanisme prédictif de l’agent va se baser sur ce tableau pour anticiper l’interaction qu’il pourra faire au temps _t+1_ connaissant l’interaction qu’il a faite au temps _t_.
 
+![Trace_agent_4](https://user-images.githubusercontent.com/11695651/142997477-f6fe1338-f097-454e-aa56-42f36c7d1844.PNG)
+
+_Figure 1: Exemple de trace de l'Agent4 dans l'Environnement3._
+
 Tester l'Agent4 dans l'environnement TurtlePy utilisé [précédemment](Agent-3). Il ne peut pas toujours anticiper qu'il va se cogner, mais quand il se cogne, il pourra anticiper que s'il essaie d'avancer encore, il se cognera à nouveau. 
