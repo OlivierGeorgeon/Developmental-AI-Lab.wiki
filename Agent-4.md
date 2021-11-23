@@ -4,9 +4,9 @@ Créer l’Agent4 qui apprend à anticiper les résultats de ses actions dans n�
 
 L’agent 4 va donc devoir choisir sa prochaine action en fonction du contexte dans lequel il se situe.
 
-Nous allons caractériser le contexte par l’interaction (couple [action, outcome]) qui a été effectuée au cycle d’avant. Il nous faut un tableau qui mémorise les couples [interaction(_t-1_), interaction(_t_)]. A la fin de chaque cycle _t_, l'agent enregistre une ligne dans ce tableau si elle n’existe pas déjà.
+Nous allons caractériser le contexte par l’interaction (couple [action, outcome]) qui a été effectuée au cycle d’avant. A chaque fin de cycle _t_, l'agent doit mémoriser la séquence [interaction(_t-1_), interaction(_t_)] qui a été effectuée.
 
-Le mécanisme prédictif de l’agent va se baser sur ce tableau pour anticiper l’interaction qu’il pourra faire au temps _t+1_ connaissant l’interaction qu’il a faite au temps _t_.
+Le mécanisme prédictif de l’agent va se baser sur cette mémoire des séquences pour anticiper l’interaction qu’il pourra faire au temps _t+1_ connaissant l’interaction qu’il a faite au temps _t_.
 
 ![Trace_agent_4](https://user-images.githubusercontent.com/11695651/142997477-f6fe1338-f097-454e-aa56-42f36c7d1844.PNG)
 
