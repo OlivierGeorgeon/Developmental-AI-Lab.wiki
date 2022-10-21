@@ -7,6 +7,6 @@ Dans la trace, on doit donc voir que l’agent répète plusieurs fois une actio
 
 
 ![Trace_anticipation_ennui_hedoniste](https://user-images.githubusercontent.com/11695651/98084964-e7488680-1e7c-11eb-901a-5f3b6003c432.PNG)
-_Figure 1. Noter que pendant les 4 premiers cycles d'interaction, l'agent n'essaie pas action 1 car il ignore encore qu'elle produit outcome 1 qui correspond à une interaction de valeur hédoniste positive._
+_Figure 1. Noter que pendant les 4 premiers cycles d'interaction, l'agent n'essaie pas action 1 car il ignore encore qu'elle produit outcome 1 qui correspond à une interaction de valence positive._
 
-Tester votre agent dans Environment1 et dans Environment2, et en modifiant la table des valeurs hédonistes d’interaction, par exemple  `hedonist_table = [[1, -1], [1, -1]]`
+Tester votre agent dans Environment1 et dans Environment2. Testez aussi votre agent avec une table de valences différentes, par exemple  `valences = [[1, -1], [1, -1]]`
