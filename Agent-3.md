@@ -9,7 +9,7 @@ Cet environnement renvoie outcome 0 quand la tortue avance sans se cogner, et ou
 
 _Figure 1: Les déplacements générées par TurtlePy-enacter dans l'environnement TurtlePy_
 
-Créer un Agent3 en modificiant votre Agent2 pour qu'il puisse choisir parmi 3 actions: 0, 1 ou 2. 
+Créer un Agent3 en modifiant votre Agent2 pour qu'il puisse choisir parmi 3 actions: 0, 1 ou 2. 
 Choisissez des valeurs hédonistes pour chaque interaction qui font que l'agent génère un comportement un peu intéressant dans l'environnement TurtlePy. 
 
 Modifier le code de Agent3 pour rendre ses comportements encore un peu plus intéressants mais sans coder des présuppositions sur ses actions ni sur les outcomes. Il faut que votre agent génère des comportements intéressants même si on inverse les codes des actions et des outcomes dans l'environnement (mais on garde la possibilité d'adapter la table hédoniste).  
