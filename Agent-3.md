@@ -1,7 +1,7 @@
 # L'agent qui pilotait une tortue
 
 Excuter [l'Agent2 que vous avez fait précédemment](Agent-2) dans l'environnement TurtlePy. 
-Pour cela, utiliser le programme [Turtlepy_enacter.py](https://github.com/OlivierGeorgeon/TestROS/blob/master/turtlepy_enacter.py).
+Pour cela, modifiez `world.py` pour que votre agent interafisse avec l'environnement [Turtlepy_enacter.py](https://github.com/OlivierGeorgeon/TestROS/blob/master/turtlepy_enacter.py).
 
 Cet environnement renvoie outcome 0 quand la tortue avance sans se cogner, et outcome 1 quand elle se cogne sur le bord de la fenêtre. Il peut être nécessaire d'agrandir la fenêtre avec votre souris pour voir le bord. 
 
