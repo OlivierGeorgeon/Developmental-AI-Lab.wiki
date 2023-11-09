@@ -14,4 +14,4 @@ Le mécanisme prédictif de l’agent va se baser sur cette mémoire des séquen
 
 _Figure 1: Exemple de trace de l'Agent4 dans l'Environnement3._
 
-Tester l'Agent4 dans l'environnement TurtlePy utilisé [précédemment](Agent-3). Il ne peut pas toujours anticiper qu'il va se cogner, mais quand il se cogne, il pourra anticiper que s'il essaie d'avancer encore, il se cognera à nouveau. 
+Tester l'Agent4 dans l'environnement TurtlePy utilisé [précédemment](Agent-3) en lui permettant de choisir parmi les trois actions possibles 0, 1, ou 2. Il ne peut pas toujours anticiper qu'il va se cogner, mais quand il se cogne, il pourra anticiper que s'il essaie d'avancer encore, il se cognera à nouveau. 
