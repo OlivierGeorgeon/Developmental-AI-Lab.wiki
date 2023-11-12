@@ -19,11 +19,11 @@ Press the action keys. The robot executes your commands. Your python terminal di
 ![OsoyooWifi](https://github.com/OlivierGeorgeon/TestROS/assets/11695651/6a6e135c-3586-4c3f-9c0f-9a4f250f1de6)
 Figure 1: The trace showing the enaction of three interactions
 
-When you press a key, the program sends `Sent packet` UDP packet to the robot. The field `"clock"` is an incremental number. the field `"action"` is your key.
-The robot executes your command and returns the `Received packet`.  
-If the wifi connection fails, the timeout is triggered and the `Received packet` is `None`. The clock is not incremented.
+When you press a key, the program sends the command packet to the robot via UDP. The field `"clock"` is an incremental number. The field `"action"` is your key.
+The robot executes your command and returns the outcome packet.  
+If the wifi connection fails, the timeout is triggered and the outcome packet is `None`. The clock is not incremented.
 
-If the robot receives a packet containing a clock lower or equal to a packet already received, it does not re-execute the command and it immediately resends the latest outcome packet.
+If the robot receives a command packet containing a clock lower or equal to a packet already received, it does not re-execute the command, and it immediately resends the latest outcome packet.
 
 Table 1 summarizes the recognized commands. We use a standard keyboard numerical pad. 
 These commands are interrupted if the robot detects a black line on the floor.
