@@ -16,6 +16,8 @@ Faite
 
 * [Agent 1](Agent-1)
 * [Agent 2](Agent-2)
+* [Agent 3](Agent-3)
+* [Agent 4](Agent-4)
 
 A chaque fois, compléter les TODOs: 
 
