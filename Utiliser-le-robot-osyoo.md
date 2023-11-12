@@ -23,7 +23,7 @@ When you press a key, the program sends an UDP packet to the robot. The field `"
 The robot executes your command and returns the `Received packet`.  
 If the wifi connection fails, the timeout is triggered and the `Received packet` is `None`. The clock is not incremented.
 
-Table 1 summarizes the recognized commands. We use the keyboard's numerical pad. 
+Table 1 summarizes the recognized commands. We use a standard keyboard numerical pad. 
 
 Table 1
 |Action key| Command|
