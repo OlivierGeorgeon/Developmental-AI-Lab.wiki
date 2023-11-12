@@ -24,6 +24,7 @@ Figure 1: The trace showing the enaction of three interactions
 
 When you press a key, the program sends the command packet to the robot via UDP. The field `"clock"` is an incremental number. The field `"action"` is your key.
 The robot executes your command and returns the outcome packet.  
+
 If the wifi connection fails, the timeout is triggered and the outcome packet is `None`. The clock is not incremented.
 
 If the robot receives a command packet containing a clock equal to the clock previously received, it does not re-execute the command, and it immediately resends the latest outcome packet.
