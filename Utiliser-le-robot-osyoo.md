@@ -42,8 +42,8 @@ Table 2 give optional fields that can be added to the command packet with the co
 
 |Field| Command | Description |
 |---|---|---|
-| duration | 4, 6, 8| The duration of the translation in milliseconds| 
-| angle | 1 | The angle of rotation in degrees. Negative angle turn right |
-| span | -| The span of the saccade during scan in degrees |
+| `"duration"` | 4, 6, 8| The duration of the translation in milliseconds| 
+| `"angle"` | 1 | The angle of rotation in degrees. Negative angle turn right |
+| `"span"` | -| The span of the saccade during the scan in degrees |
 
 
