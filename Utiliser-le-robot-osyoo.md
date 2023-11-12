@@ -28,7 +28,7 @@ If the robot receives a command packet containing a clock lower or equal to a cl
 Table 1 summarizes the recognized actions. We use a standard keyboard numerical pad. 
 These actions are interrupted if the robot detects a black line on the floor or an impact with an obstacle.
 
-Table 1
+Table 1: Recognized commands
 |Action key| Command|
 |---|---|
 | 1 | Turn in the spot to the left by 45°|
