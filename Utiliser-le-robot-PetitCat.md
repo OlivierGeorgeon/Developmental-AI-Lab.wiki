@@ -61,7 +61,7 @@ The optional fields only apply to some commands indicated in the _Command_ colum
 # Main outcome fields
 
 Table 3 summarizes the main fields sent by the robots in the outcome packet.
-Some fields are not returned by all the interactions.
+Some fields are not returned for all the interactions.
 
 Table 3: Main outcome fields.
 |Field| Description |
