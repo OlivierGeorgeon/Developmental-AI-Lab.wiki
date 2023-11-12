@@ -1,5 +1,9 @@
 # INSTALLER L'ENVIRONNEMENT
 
+Cette page est une première étape pour ceux qui souhaiteraient interfacer ce tutoriel avec un robot utilisant ROS, tel que le TurtleBot. 
+
+Si vous faites seulement le TP de Master IA, ou êtes intéressé par interfacer ce tutoriel avec le robot Osoyoo, inutile de lire cette page. 
+
 ## Installer ROS dans une machine virtuelle 
 
 Pour installer l'environnement ROS dans une machine virtuelle VirtualBox, suivez les étapes 1 et 2 de la procédure [Configuration de l'environnement de travail](https://github.com/UCLy/INIT/wiki/Configuration-de-l'environnement-de-travail).
