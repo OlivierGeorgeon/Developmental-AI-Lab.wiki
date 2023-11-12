@@ -14,4 +14,6 @@ On your PC, run the file [OsoyooWifi](https://github.com/OlivierGeorgeon/TestROS
 py OsoyooWifi.py 192.168.8.242
 ```
 
+Press the action keys. The robot executes your commands. Your python terminal displays the logs as in Figure 1. 
 
+  
