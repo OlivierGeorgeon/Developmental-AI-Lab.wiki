@@ -2,4 +2,4 @@
 
 [Utiliser le robot Osoyoo](https://github.com/OlivierGeorgeon/TestROS/wiki/Utiliser-le-robot-osyoo)
 
-[Utiliser l'environnement turtlesim](https://github.com/OlivierGeorgeon/TestROS/wiki/Utiliser-l'environnement-turtlesim) (Pour ceux qui souhaiteraient utiliser un robot fonctionnant sour ROS, tel que le TurtleBot.)
+[Utiliser l'environnement turtlesim](https://github.com/OlivierGeorgeon/TestROS/wiki/Utiliser-l'environnement-turtlesim) (Pour ceux qui souhaiteraient interfacer ce tutoriel avec un robot fonctionnant sour ROS, tel que le TurtleBot.)
