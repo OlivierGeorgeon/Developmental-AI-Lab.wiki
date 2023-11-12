@@ -19,4 +19,14 @@ Press the action keys. The robot executes your commands. Your python terminal di
 ![OsoyooWifi](https://github.com/OlivierGeorgeon/TestROS/assets/11695651/6a6e135c-3586-4c3f-9c0f-9a4f250f1de6)
 Figure 1: Trace
 
-  
+Table 1 summarizes the recognized commands.
+
+|Action key| Command|
+|---|---|
+| 1 | Turn in the spot to the left by 45°|
+| 2 | Move backward during 500ms|
+| 3 | Turn in the spot to the right by 45°|
+| 4 | Swipe left during 1s|
+| 6 | Swipe right during 1s|
+| 8 | Move forward during 1s|
+| - | Scan the environment with the head|
