@@ -55,6 +55,8 @@ The optional fields only apply to some commands indicated in the _Command_ colum
 
 # Main outcome fields
 
+Some fields are not returned by all the interactions.
+
 |Field| Description |
 |---|---|
 | `"clock"` | The clock resent for checking | 
