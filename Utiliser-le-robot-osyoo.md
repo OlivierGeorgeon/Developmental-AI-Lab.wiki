@@ -25,8 +25,8 @@ If the wifi connection fails, the timeout is triggered and the outcome packet is
 
 If the robot receives a command packet containing a clock lower or equal to a clock previously received, it does not re-execute the command, and it immediately resends the latest outcome packet.
 
-Table 1 summarizes the recognized commands. We use a standard keyboard numerical pad. 
-These commands are interrupted if the robot detects a black line on the floor.
+Table 1 summarizes the recognized actions. We use a standard keyboard numerical pad. 
+These actions are interrupted if the robot detects a black line on the floor.
 
 Table 1
 |Action key| Command|
