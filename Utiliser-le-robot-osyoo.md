@@ -39,16 +39,18 @@ Table 1: Main recognized commands
 | 8 | Move forward during 1000ms|
 | - | Scan the environment with the head|
 
-# Main additional command fields
+# Main command fields
 
-Table 2 gives optional fields that can be added to the command packet with the commands to which they apply. 
-To try these fields, you must modify `OsoyooWifi.py`.
+Table 2 summarizes the main command fields. 
+To try the optional fields, you must modify `OsoyooWifi.py`.
 
-|Field| Command | Description |
+|Field| Command | Status | Description |
 |---|---|---|
-| `"duration"` | 4, 6, 8| The duration of the translation in milliseconds| 
-| `"angle"` | 1 | The angle of rotation in degrees. Negative angles turn right |
-| `"span"` | -| The span of the saccades during the scan in degrees |
+| `"clock"` | all | Mandatory | The time-stamp of the interaction | 
+| `"action"` | all | Mandatory | The action code | 
+| `"duration"` | 4, 6, 8| Optional | The duration of the translation in milliseconds| 
+| `"angle"` | 1 | Optional | The angle of rotation in degrees. Negative angles turn right |
+| `"span"` | - | Optional | The span of the saccades during the scan in degrees |
 
 # Main outcome fields
 
