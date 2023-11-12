@@ -38,12 +38,13 @@ Table 1
 
 # Additional command fields
 
-Table 2 give optional fields that can be added to the command packet with the commands to which they apply.
+Table 2 gives optional fields that can be added to the command packet with the commands to which they apply. 
+To try these fields, you must modify `OsoyooWifi.py`.
 
 |Field| Command | Description |
 |---|---|---|
 | `"duration"` | 4, 6, 8| The duration of the translation in milliseconds| 
-| `"angle"` | 1 | The angle of rotation in degrees. Negative angle turn right |
+| `"angle"` | 1 | The angle of rotation in degrees. Negative angles turn right |
 | `"span"` | -| The span of the saccade during the scan in degrees |
 
 
