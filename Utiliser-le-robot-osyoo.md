@@ -45,7 +45,7 @@ Table 2 summarizes the main command fields.
 To try the optional fields, you must modify `OsoyooWifi.py`.
 
 |Field| Command | Status | Description |
-|---|---|---|
+|---|---|---|---|
 | `"clock"` | all | Mandatory | The time-stamp of the interaction | 
 | `"action"` | all | Mandatory | The action code | 
 | `"duration"` | 4, 6, 8| Optional | The duration of the translation in milliseconds| 
