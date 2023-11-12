@@ -18,7 +18,7 @@ Clone this project or download the file [PetitCatTester.py](https://github.com/O
 Run OsoyooWifi.py with the IP address of you robot as an argument. For example: 
 
 ```
-py OsoyooWifi.py 192.168.8.242
+py PetitCatTester.py 192.168.8.242
 ```
 
 Press the action keys. The robot executes your commands. Your python terminal displays the logs as in Figure 1. 
