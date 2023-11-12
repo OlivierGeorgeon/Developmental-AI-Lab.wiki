@@ -4,7 +4,7 @@
 
 Follow the tutorial https://github.com/OlivierGeorgeon/osoyoo/wiki.
 
-This tutorial was tested with [osoyoo_enacter.ino](autocat_enacter/autocat_enacter.ino) commit [501bb93](https://github.com/OlivierGeorgeon/osoyoo/commit/501bb93fe85c968200a9b43531e2d7d6cc116101).
+This tutorial was tested with [osoyoo_enacter.ino](https://github.com/OlivierGeorgeon/osoyoo/blob/master/autocat_enacter/autocat_enacter.ino) commit [501bb93](https://github.com/OlivierGeorgeon/osoyoo/commit/501bb93fe85c968200a9b43531e2d7d6cc116101).
 ## Run the test
 
 Switch on the robot and read its IP address in the Arduino IDE terminal.
