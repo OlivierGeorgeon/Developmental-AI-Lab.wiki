@@ -11,6 +11,8 @@ It should work with the latest commit but it was tested with commit [501bb93](ht
 
 Switch on the robot and read its IP address in the Arduino IDE terminal.
 
+Make sure your PC is connected to the same wifi as the robot.
+
 Clone this project or download the file [OsoyooWifi.py](https://github.com/OlivierGeorgeon/TestROS/blob/master/OsoyooWifi.py).
 
 Run OsoyooWifi.py with the IP address of you robot as an argument. For example: 
