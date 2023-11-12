@@ -1,6 +1,6 @@
-# Test the Osoyoo Robot
+# Test the PetitCat Robot
 
-## Prepare your Osoyoo robot
+## Prepare your robot
 
 Follow the tutorial https://github.com/OlivierGeorgeon/osoyoo/wiki.
 
