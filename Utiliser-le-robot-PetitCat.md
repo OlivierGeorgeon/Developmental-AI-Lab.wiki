@@ -54,8 +54,8 @@ The optional fields only apply to some commands indicated in the _Command_ colum
 
 |Field| Command | Status | Description |
 |---|---|---|---|
-| `"clock"` | all | Mandatory | The incremental number of the interaction since startup. | 
-| `"action"` | all | Mandatory | The action code | 
+| `"clock"` | all | Required | The incremental number of the interaction since startup. | 
+| `"action"` | all | Required | The action code | 
 | `"color"` | all | Optional | The color code of the emotion led: 0: off, 1: white, 2: green, 3: bleue, 4: red, 5: orange. |
 | `"duration"` | 4, 6, 8| Optional | The duration of the translation in milliseconds| 
 | `"angle"` | 1 | Optional | The angle of rotation in degrees. Negative angles turn right |
