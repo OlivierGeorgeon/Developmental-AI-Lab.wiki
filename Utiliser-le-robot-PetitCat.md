@@ -45,7 +45,7 @@ Table 1: Main recognized commands
 
 # Main command fields
 
-Table 2 summarizes the main command fields. 
+Table 2 summarizes the main command fields of the command packet sent to the robot. 
 To try the optional fields, you must modify `OsoyooWifi.py`.
 The optional fields only apply to some commands indicated in the _Command_ column.
 
@@ -60,8 +60,10 @@ The optional fields only apply to some commands indicated in the _Command_ colum
 
 # Main outcome fields
 
+Table 3 summarizes the main fields sent by the robots in the outcome packet.
 Some fields are not returned by all the interactions.
 
+Table 3: Main outcome fields.
 |Field| Description |
 |---|---|
 | `"clock"` | The clock resent for checking | 
