@@ -51,7 +51,7 @@ The optional fields only apply to some commands indicated in the _Command_ colum
 |---|---|---|---|
 | `"clock"` | all | Mandatory | The incremental number of the interaction since startup. | 
 | `"action"` | all | Mandatory | The action code | 
-| `"color"` | all | Optional | The color code of the emotion led: 0: off, 1:white, 2: green, 3:bleue, 4:red, 5:orange. |
+| `"color"` | all | Optional | The color code of the emotion led: 0: off, 1: white, 2: green, 3: bleue, 4: red, 5: orange. |
 | `"duration"` | 4, 6, 8| Optional | The duration of the translation in milliseconds| 
 | `"angle"` | 1 | Optional | The angle of rotation in degrees. Negative angles turn right |
 | `"span"` | - | Optional | The span of the saccades during the scan in degrees |
