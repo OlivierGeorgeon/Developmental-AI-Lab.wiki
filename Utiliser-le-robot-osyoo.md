@@ -1,4 +1,9 @@
-Je vais bientôt écrire le tutoriel ici pour Howard ;-).
+# Test the Osoyoo Robot
 
-Le fichier qui permet de controler le robot Osoyoo depuis la console est celui-ci: 
-https://github.com/OlivierGeorgeon/TestROS/blob/master/OsoyooCarEnacterView.py
+Run the file [OsoyooWifi](https://github.com/OlivierGeorgeon/TestROS/blob/master/OsoyooWifi.py) with the IP address of you robot as an argument: 
+
+```
+py OsoyooWifi.py 192.168.8.242
+```
+
+
