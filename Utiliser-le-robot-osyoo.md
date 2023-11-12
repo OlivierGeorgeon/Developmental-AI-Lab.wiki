@@ -13,7 +13,7 @@ Switch on the robot and read its IP address in the Arduino IDE terminal.
 
 Clone this project or download the file [OsoyooWifi.py](https://github.com/OlivierGeorgeon/TestROS/blob/master/OsoyooWifi.py).
 
-On your PC, run OsoyooWifi.py with the IP address of you robot as an argument. For example: 
+Run OsoyooWifi.py with the IP address of you robot as an argument. For example: 
 
 ```
 py OsoyooWifi.py 192.168.8.242
