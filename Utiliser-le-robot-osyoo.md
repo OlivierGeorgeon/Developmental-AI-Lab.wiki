@@ -64,8 +64,8 @@ Some fields are not returned by all the interactions.
 | `"clock"` | The clock resent for checking | 
 | `"action"` | The action resent for checking | 
 | `"duration1"` | The duration of the interaction before interruption due to black line or impact | 
-| `"head_angle"` | The direction of the head in degrees. 0° is forward. | 
-| `"echo_distance"` | The distance of the ultrasonic echo in mm. | 
+| `"head_angle"` | The direction of the head in degrees at the end of the interaction. 0° is forward. | 
+| `"echo_distance"` | The distance of the ultrasonic echo in mm at the end of the interaction. | 
 | `"floor"` | Black line detection event: 0: None, 1: right, 2: left, 3: front. | 
 | `"color"` | RGB+Clear color measured by the floor color sensor at the end of the interaction| 
 | `"floor"` | Black line detection event: 0: None, 1: right, 2: left, 3: front. | 
