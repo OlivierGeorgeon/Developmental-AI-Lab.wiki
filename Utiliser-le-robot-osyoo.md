@@ -39,7 +39,7 @@ Table 1
 | 8 | Move forward during 1000ms|
 | - | Scan the environment with the head|
 
-# Additional command fields
+# Main additional command fields
 
 Table 2 gives optional fields that can be added to the command packet with the commands to which they apply. 
 To try these fields, you must modify `OsoyooWifi.py`.
@@ -49,5 +49,23 @@ To try these fields, you must modify `OsoyooWifi.py`.
 | `"duration"` | 4, 6, 8| The duration of the translation in milliseconds| 
 | `"angle"` | 1 | The angle of rotation in degrees. Negative angles turn right |
 | `"span"` | -| The span of the saccades during the scan in degrees |
+
+# Main outcome fields
+
+|Field| Description |
+|---|---|
+| `"clock"` | The clock resent for checking | 
+| `"action"` | The action resent for checking | 
+| `"duration1"` | The duration of the interaction before interruption due to black line or impact | 
+| `"head_angle"` | The direction of the head in degrees. O is forward. | 
+| `"echo_distance"` | The distance of the ultrasonic echo in mm. | 
+| `"floor"` | Black line detection event: 0: None, 1: right, 2: left, 3: front. | 
+| `"color"` | RGB+Clear color measured by the floor color sensor at the end of the interaction| 
+| `"floor"` | Black line detection event: 0: None, 1: right, 2: left, 3: front. | 
+| `"azimuth"` | The azimuth in degrees (angle from North) measured by the compass in the IMU board | 
+| `"duration"` | Total duration of the interaction in ms. | 
+| `"impact"` | Impact event triggered by the IMU board: 0: None, 1: left, 2: right, 3: front. | 
+| `"echoes"` | the array of echoes gathered during scanning. | 
+
 
 
