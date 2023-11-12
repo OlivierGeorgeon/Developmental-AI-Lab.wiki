@@ -30,7 +30,7 @@ When you press a key, the program sends the command packet to the robot via UDP.
 The robot executes your command and returns the outcome packet.  
 If the wifi connection fails, the timeout is triggered and the outcome packet is `None`. The clock is not incremented.
 
-If the robot receives a command packet containing a clock lower or equal to a clock previously received, it does not re-execute the command, and it immediately resends the latest outcome packet.
+If the robot receives a command packet containing a clock equal to the clock previously received, it does not re-execute the command, and it immediately resends the latest outcome packet.
 
 Table 1 summarizes the recognized actions. We use a standard keyboard numerical pad. 
 These actions are interrupted if the robot detects a black line on the floor or an impact with an obstacle.
