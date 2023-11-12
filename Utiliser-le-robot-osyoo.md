@@ -19,7 +19,7 @@ Press the action keys. The robot executes your commands. Your python terminal di
 ![OsoyooWifi](https://github.com/OlivierGeorgeon/TestROS/assets/11695651/6a6e135c-3586-4c3f-9c0f-9a4f250f1de6)
 Figure 1: Trace
 
-Table 1 summarizes the recognized commands.
+Table 1 summarizes the recognized commands. We use the keyboard's numerical pad. 
 
 |Action key| Command|
 |---|---|
