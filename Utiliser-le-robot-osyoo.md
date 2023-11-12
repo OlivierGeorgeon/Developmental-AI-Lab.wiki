@@ -45,6 +45,6 @@ To try these fields, you must modify `OsoyooWifi.py`.
 |---|---|---|
 | `"duration"` | 4, 6, 8| The duration of the translation in milliseconds| 
 | `"angle"` | 1 | The angle of rotation in degrees. Negative angles turn right |
-| `"span"` | -| The span of the saccade during the scan in degrees |
+| `"span"` | -| The span of the saccades during the scan in degrees |
 
 
