@@ -15,7 +15,7 @@ Make sure your PC is connected to the same wifi as the robot.
 
 Clone this project or download the file [PetitCatTester.py](https://github.com/OlivierGeorgeon/TestROS/blob/master/PetitCatTester.py).
 
-Run OsoyooWifi.py with the IP address of you robot as an argument. For example: 
+Run PetitCatTester.py with the IP address of you robot as an argument. For example: 
 
 ```
 py PetitCatTester.py 192.168.8.242
