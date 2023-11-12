@@ -77,7 +77,7 @@ Some fields are not returned by all the interactions.
 | `"azimuth"` | The azimuth in degrees (angle from North) measured by the compass in the IMU board | 
 | `"duration"` | Total duration of the interaction in ms. | 
 | `"impact"` | Impact event triggered by the IMU board: 0: None, 1: left, 2: right, 3: front. | 
-| `"echoes"` | the array of echoes gathered during scanning. | 
+| `"echoes"` | The array of echoes gathered during scanning. | 
 
 
 
