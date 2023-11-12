@@ -23,7 +23,7 @@ py PetitCatTester.py 192.168.8.242
 
 Press the action keys. The robot executes your commands. Your python terminal displays the logs as in Figure 1. 
 
-![OsoyooWifi](https://github.com/OlivierGeorgeon/TestROS/assets/11695651/6a6e135c-3586-4c3f-9c0f-9a4f250f1de6)
+![PetitCatTester](https://github.com/OlivierGeorgeon/TestROS/assets/11695651/32202abd-6e7a-4109-adb7-43b03efc7a94)
 Figure 1: The trace showing the enaction of three interactions
 
 When you press a key, the program sends the command packet to the robot via UDP. The field `"clock"` is an incremental number. The field `"action"` is your key.
