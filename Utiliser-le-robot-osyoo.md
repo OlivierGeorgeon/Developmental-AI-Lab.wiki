@@ -39,7 +39,7 @@ Table 1: Main recognized commands
 |Action key| Command|
 |---|---|
 | 1 | Turn in the spot to the left by 45°|
-| 2 | Move backward during 500ms|
+| 2 | Move backward during 1000ms|
 | 3 | Turn in the spot to the right by 45°|
 | 4 | Swipe left during 1000ms|
 | 6 | Swipe right during 1000ms|
