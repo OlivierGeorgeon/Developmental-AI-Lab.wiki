@@ -68,7 +68,6 @@ Some fields are not returned by all the interactions.
 | `"echo_distance"` | The distance of the ultrasonic echo in mm at the end of the interaction. | 
 | `"floor"` | Black line detection event: 0: None, 1: right, 2: left, 3: front. | 
 | `"color"` | RGB+Clear color measured by the floor color sensor at the end of the interaction| 
-| `"floor"` | Black line detection event: 0: None, 1: right, 2: left, 3: front. | 
 | `"azimuth"` | The azimuth in degrees (angle from North) measured by the compass in the IMU board | 
 | `"duration"` | Total duration of the interaction in ms. | 
 | `"impact"` | Impact event triggered by the IMU board: 0: None, 1: left, 2: right, 3: front. | 
