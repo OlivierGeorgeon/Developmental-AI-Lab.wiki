@@ -1,6 +1,6 @@
 # INSTALLER L'ENVIRONNEMENT
 
-Cette page est une première étape pour ceux qui souhaiteraient interfacer ce tutoriel avec un robot utilisant ROS, tel que le TurtleBot. 
+Cette page est une première étape pour interfacer ce tutoriel avec un robot utilisant ROS, tel que le TurtleBot. 
 
 Si vous faites seulement le TP de Master IA, ou êtes intéressé par interfacer ce tutoriel avec le robot Osoyoo, inutile de lire cette page. 
 
