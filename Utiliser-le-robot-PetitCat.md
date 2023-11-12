@@ -1,11 +1,7 @@
 # Test the PetitCat Robot
 
-## Prepare your robot
-
-Follow the tutorial https://github.com/OlivierGeorgeon/osoyoo/wiki.
-
-This tutorial uses [osoyoo_enacter.ino](https://github.com/OlivierGeorgeon/osoyoo/blob/master/autocat_enacter/autocat_enacter.ino). 
-It should work with the latest commit but it was tested with commit [501bb93](https://github.com/OlivierGeorgeon/osoyoo/commit/501bb93fe85c968200a9b43531e2d7d6cc116101).
+This page explains how to test the [PetitCat](https://github.com/OlivierGeorgeon/osoyoo/wiki) robot using the [PetitCatTester.py](https://github.com/OlivierGeorgeon/TestROS/blob/master/PetitCatTester.py) file. 
+Alternatively, you can use the [PetitCatTester.ipynb](https://github.com/OlivierGeorgeon/TestROS/blob/master/PetitCatTester.ippynb) notebook.
 
 ## Run the test
 
