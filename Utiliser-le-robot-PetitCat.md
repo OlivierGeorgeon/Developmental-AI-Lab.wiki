@@ -45,18 +45,22 @@ Table 1: Main recognized commands
 
 # Main command fields
 
-Table 2 summarizes the main command fields of the command packet sent to the robot. 
-To try the optional fields, you must modify `OsoyooWifi.py`.
+Table 2 summarizes the main fields of the command packet sent to the robot. 
+To try the optional fields, you must modify `PetitCatTester.py`.
 The optional fields only apply to some commands indicated in the _Command_ column.
 
 |Field| Command | Status | Description |
 |---|---|---|---|
 | `"clock"` | all | Required | The incremental number of the interaction since startup. | 
 | `"action"` | all | Required | The action code | 
+| `"focus_x"` | all except -| Optional | The x coordinates of the focus point in mm |
+| `"focus_y"` | all except -| Optional | The y coordinates of the focus point in mm |
 | `"color"` | all | Optional | The color code of the emotion led: 0: off, 1: white, 2: green, 3: bleue, 4: red, 5: orange. |
 | `"duration"` | 2, 4, 8| Optional | The duration of the translation in milliseconds| 
 | `"angle"` | 1 | Optional | The angle of rotation in degrees. Negative angles turn right |
 | `"span"` | - | Optional | The span of the saccades during the scan in degrees |
+
+During the interaction, the robot will keep its head towards the focus point defined by `"focus_x"` and `"focus_y"` coordinates. 
 
 # Main outcome fields
 
