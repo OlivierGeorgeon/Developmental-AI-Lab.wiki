@@ -47,7 +47,7 @@ Table 1: Main recognized commands
 
 Table 2 summarizes the main fields of the command packet sent to the robot. 
 To try the optional fields, you must modify `PetitCatTester.py`.
-The optional fields only apply to some commands indicated in the _Command_ column.
+Some optional fields only apply to some commands indicated in the _Command_ column.
 
 |Field| Command | Status | Description |
 |---|---|---|---|
