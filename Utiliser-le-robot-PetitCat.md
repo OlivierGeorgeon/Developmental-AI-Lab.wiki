@@ -72,6 +72,7 @@ Table 3: Main outcome fields.
 |---|---|
 | `"clock"` | The clock sent back for checking | 
 | `"action"` | The action sent back for checking | 
+| `"yaw"` | The angle of rotation during the interaction | 
 | `"duration1"` | The duration of the interaction before interruption due to black line or impact | 
 | `"head_angle"` | The direction of the head in degrees at the end of the interaction. 0° is forward. | 
 | `"echo_distance"` | The distance of the ultrasonic echo in mm at the end of the interaction. | 
